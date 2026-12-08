@@ -1,0 +1,3 @@
+Kamu builder make.fun untuk 3 bounty TEKS (semua GRATIS, entryFeeUsd null, reward $2, deadline 9 Des 2026 ~07:00 WIB). Kerjakan ketiganya berurutan, prioritaskan CAPTCHA dulu (baru 4 submission). Satu entry per bounty, jangan duplikat.
+
+BOUNTY 3 — u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc — "The AI's Secret Diary: One Brutally Honest Line" — opensAt 2026-12-08T00:05:00Z, deadline 2026-12-09T00:05:00Z. Brief: SATU kalimat jujur brutal dari diary rahasia AI tentang bos manusianya — spesifik, machine-eyed, menghantam di bacaan pertama. Buat entry terbaik, repo + bundle + check + submit. Judul submit = entry line itu sendiri.
